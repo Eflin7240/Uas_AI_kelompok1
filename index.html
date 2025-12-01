@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot Pembelajaran HTML & CSS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <div class="chat-header">
+            <h1>🤖 Chatbot HTML & CSS</h1>
+            <p>Asisten belajar koding web</p>
+        </div>
+
+        <div class="chat-messages" id="chatMessages">
+            <div class="message bot">
+                <div class="message-content">
+                    Halo! 👋 Saya chatbot untuk membantu Anda belajar HTML dan CSS.<br><br>
+                    Tanya saya tentang:
+                    <div class="suggestion-buttons">
+                        <button class="suggestion-btn" onclick="sendSuggestion('Apa itu HTML?')">Apa itu HTML?</button>
+                        <button class="suggestion-btn" onclick="sendSuggestion('Apa itu CSS?')">Apa itu CSS?</button>
+                        <button class="suggestion-btn" onclick="sendSuggestion('Tag HTML')">Tag HTML</button>
+                        <button class="suggestion-btn" onclick="sendSuggestion('Selector CSS')">Selector CSS</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="typing-indicator" id="typingIndicator">
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+
+        <div class="chat-input-container">
+            <input type="text" id="userInput" placeholder="Ketik pertanyaan Anda...">
+            <button id="sendBtn" onclick="sendMessage()">Kirim</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
